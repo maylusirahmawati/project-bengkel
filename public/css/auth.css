@@ -1,0 +1,93 @@
+:root {
+    --mint-julep: #F1E4C3;   
+    --burnt-umber: #832D24;   
+    --outer-space: #323C3B;    
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--mint-julep);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--outer-space);
+    display: flex;
+    justify-content: center; /* Tengah secara horizontal */
+    align-items: center;     /* Tengah secara vertikal */
+    min-height: 100vh;
+    margin: 0px;
+    padding: 0px;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    width: 500px;
+    min-height: 200px;
+    background-color: var(--burnt-umber);
+    padding: 20px;
+    margin: 0 auto;
+    border-radius: 15px;
+    flex-direction: column;
+}
+
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+    color: #F1E4C3;
+    font-size: 35px;
+}
+
+.wrapper input {
+    width: 350px;
+    height: 30px;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: none;
+    padding: 5px;
+}
+
+.wrapper textarea {
+    margin-top: 20px;
+    width: 350px;
+    border-radius: 5px;
+    height: 70px;
+}
+
+.wrapper select {
+    border-radius: 5px;
+    margin-top: 20px;
+    width: 350px;
+    height: 40px;
+}
+
+button {
+    margin-top: 20px;
+    background-color: var(--outer-space);
+    border: none;
+    font-size: 15px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: var(--white);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+button:hover {
+    background-color: var(--mint-julep);
+    color: #323C3B;
+}
+
+p {
+    color: var(--mint-julep);
+}
+
+a {
+    text-decoration: none;
+    color:black;
+}
+
+label {
+    color: var(--mint-julep);
+    text-align: center;
+    display: flex;
+    margin: 0px;
+}

@@ -1,0 +1,89 @@
+:root {
+    --mint-julep: #F1E4C3;   
+    --burnt-umber: #832D24;   
+    --outer-space: #323C3B;    
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--mint-julep);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--outer-space);
+    margin: 40px;
+}
+
+h2 {
+    color: var(--burnt-umber);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-left: 5px solid var(--burnt-umber);
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+/* Styling Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white);
+    border-radius: 12px;
+    overflow: hidden; /* Agar sudut border-radius terlihat */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border: none;
+}
+
+th {
+    background-color: var(--outer-space);
+    color: var(--mint-julep);
+    text-align: left;
+    padding: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    color: var(--outer-space);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover {
+    background-color: rgba(241, 228, 195, 0.3); /* Efek hover tipis warna Mint */
+}
+
+/* Styling Tombol Daftar Lagi */
+button {
+    background-color: var(--burnt-umber);
+    color: var(--mint-julep);
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(131, 45, 36, 0.2);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+button:hover {
+    background-color: var(--outer-space);
+    color: var(--white);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+a {
+    text-decoration: none;
+}
