@@ -10,8 +10,8 @@ body {
     font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     color: var(--outer-space);
     display: flex;
-    justify-content: center; /* Tengah secara horizontal */
-    align-items: center;     /* Tengah secara vertikal */
+    justify-content: center; 
+    align-items: center;    
     min-height: 100vh;
     margin: 0px;
     padding: 0px;

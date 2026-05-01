@@ -7,28 +7,13 @@
     <title>Document</title>
 </head>
 <body>
-    <h2>Data Pendaftaran</h2>
-    
-    <table border="1" cellpadding="10">
-        <tr>
-            <th>Nama</th>
-            <th>Service</th>
-            <th>No HP</th>
-        </tr>
-    
-        @foreach($pendaftaran as $data)
-        <tr>
-            <td>{{ $data->nama }}</td>
-            <td>{{ $data->service->jenis_service }}</td>
-            <td>{{ $data->no_tlp }}</td>
-        </tr>
-        @endforeach
-    </table>
-    
-    <br>
-    
+    <h2>Welcome to the User Dashboard</h2>
+
     <a href="/pendaftaran/create">
         <button>Daftar Lagi</button>
+    </a>
+    <a href="/logout">
+        <button>Logout</button>
     </a>
 </body>
 </html>

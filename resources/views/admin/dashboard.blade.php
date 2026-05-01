@@ -7,7 +7,7 @@
 </head>
 <body>
 
-    <h2>Dashboard Admin</h2>
+    <h2>Welcome to the Admin Dashboard</h2>
 
     <table>
         <thead>

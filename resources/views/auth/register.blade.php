@@ -15,7 +15,7 @@
             <input type="email" name="email" placeholder="Email">
             <input type="password" name="password" placeholder="Password"> <br>
             <button type="submit">Daftar</button>
-            <p>Already have an account? <a href="/register">Login</a></p>
+            <p>Already have an account? <a href="/login">Login</a></p>
         </form>
     </div>
 </body>
